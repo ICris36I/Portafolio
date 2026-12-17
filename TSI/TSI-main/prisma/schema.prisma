@@ -1,0 +1,96 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Usuarios {
+  cod_usuario Int    @id @default(autoincrement())
+  nombre      String @db.VarChar(100)
+  correo      String @unique @db.VarChar(150)
+  password    String @db.VarChar(60)
+  rol         String @db.VarChar(15)
+
+  ventas Ventas[]
+
+  @@map("usuarios")
+}
+
+model Clientes_fiados {
+  rut_cliente   String   @id @db.VarChar(12)
+  nombre        String   @db.VarChar(50)
+  telefono      String?  @db.VarChar(20)
+  total_deuda   Int 
+  fecha_registro DateTime @default(now())
+  activo        Boolean  @default(true)
+
+  ventas Ventas[]
+  abonos Abono[]
+
+  @@map("clientes_fiados")
+}
+
+model Productos {
+  cod_producto Int      @id 
+  nom_producto String   @unique @db.VarChar(50)
+  categoria    String   @db.VarChar(20)
+  descripcion  String?  @db.VarChar(155)
+  precio       Int  
+  imagen_url   String?  @db.VarChar(255)
+  activo       Boolean  @default(true)
+
+  detalle_venta Detalle_venta[]
+
+  @@map("productos")
+}
+
+
+model Ventas {
+  cod_venta   Int      @id @default(autoincrement())
+  cod_usuario Int
+  fecha       DateTime @default(now())
+  tipo_pago   String   @db.VarChar(20)
+  rut_cliente String?   @db.VarChar(12)
+  monto_total Int  
+  fiado       Boolean  @default(false)
+
+  usuario  Usuarios          @relation(fields: [cod_usuario], references: [cod_usuario])
+  cliente  Clientes_fiados? @relation(fields: [rut_cliente], references: [rut_cliente])
+  detalles Detalle_venta[]
+
+  @@map("ventas")
+}
+
+
+model Detalle_venta {
+  cod_producto   Int
+  cod_venta      Int
+  cantidad       Int
+  precio_unitario Int 
+
+  producto Productos @relation(fields: [cod_producto], references: [cod_producto])
+  venta    Ventas    @relation(fields: [cod_venta], references: [cod_venta])
+
+  @@id([cod_producto, cod_venta])
+  @@map("detalle_venta")
+}
+
+
+model Abono {
+  cod_abono   Int      @id @default(autoincrement())
+  fecha       DateTime @default(now())
+  rut_cliente String   @db.VarChar(12)
+  monto       Int  
+
+  cliente Clientes_fiados @relation(fields: [rut_cliente], references: [rut_cliente])
+
+  @@map("abono")
+}
