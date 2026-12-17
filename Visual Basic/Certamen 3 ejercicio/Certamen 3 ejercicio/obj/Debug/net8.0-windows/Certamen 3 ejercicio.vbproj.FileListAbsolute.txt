@@ -1,0 +1,28 @@
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\Certamen 3 ejercicio.exe
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\Certamen 3 ejercicio.deps.json
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\Certamen 3 ejercicio.runtimeconfig.json
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\Certamen 3 ejercicio.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\Certamen 3 ejercicio.pdb
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen_3_ejercicio.Form1.resources
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen_3_ejercicio.Form2.resources
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.vbproj.GenerateResource.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.AssemblyInfo.vb
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.vbproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\refint\Certamen 3 ejercicio.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.pdb
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.genruntimeconfig.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\ref\Certamen 3 ejercicio.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\System.Data.OleDb.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen 3 ejercicio.vbproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Certamen 3 ejercicio\Certamen 3 ejercicio\obj\Debug\net8.0-windows\Certamen.72E35A53.Up2Date

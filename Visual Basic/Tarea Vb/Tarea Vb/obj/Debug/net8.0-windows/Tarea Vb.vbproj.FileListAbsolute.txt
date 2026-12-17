@@ -1,0 +1,18 @@
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\bin\Debug\net8.0-windows\Tarea Vb.exe
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\bin\Debug\net8.0-windows\Tarea Vb.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea_Vb.Form1.resources
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea_Vb.Form2.resources
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea_Vb.Resources.resources
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.vbproj.GenerateResource.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.AssemblyInfo.vb
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.vbproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\refint\Tarea Vb.dll
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.pdb
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\bin\Debug\net8.0-windows\Tarea Vb.deps.json
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\bin\Debug\net8.0-windows\Tarea Vb.runtimeconfig.json
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\bin\Debug\net8.0-windows\Tarea Vb.pdb
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\Tarea Vb.genruntimeconfig.cache
+C:\Users\user\OneDrive\Escritorio\Visual Basic\Tarea Vb\Tarea Vb\obj\Debug\net8.0-windows\ref\Tarea Vb.dll

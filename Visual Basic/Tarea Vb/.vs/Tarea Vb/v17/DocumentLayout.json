@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|c:\\users\\user\\onedrive\\escritorio\\visual basic\\tarea vb\\tarea vb\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|solutionrelative:tarea vb\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|c:\\users\\user\\onedrive\\escritorio\\visual basic\\tarea vb\\tarea vb\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|solutionrelative:tarea vb\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|c:\\users\\user\\onedrive\\escritorio\\visual basic\\tarea vb\\tarea vb\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|solutionrelative:tarea vb\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|c:\\users\\user\\onedrive\\escritorio\\visual basic\\tarea vb\\tarea vb\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9469F655-1964-4F3D-92B9-458640550C4A}|Tarea Vb\\Tarea Vb.vbproj|solutionrelative:tarea vb\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form2.vb",
+              "RelativeDocumentMoniker": "Tarea Vb\\Form2.vb",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form2.vb",
+              "RelativeToolTip": "Tarea Vb\\Form2.vb",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAewDIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-29T18:58:33.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form1.vb",
+              "RelativeDocumentMoniker": "Tarea Vb\\Form1.vb",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form1.vb",
+              "RelativeToolTip": "Tarea Vb\\Form1.vb",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwD0AAACmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-29T18:29:36.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form1.vb",
+              "RelativeDocumentMoniker": "Tarea Vb\\Form1.vb",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Tarea Vb\\Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-29T18:27:15.473Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form2.vb",
+              "RelativeDocumentMoniker": "Tarea Vb\\Form2.vb",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Escritorio\\Visual Basic\\Tarea Vb\\Tarea Vb\\Form2.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Tarea Vb\\Form2.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-29T18:43:01.72Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
